@@ -1,0 +1,43 @@
+<svg width="549" height="559" viewBox="0 0 549 559" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_4_345)">
+<rect x="4" width="541" height="541" rx="67" fill="url(#paint0_linear_4_345)"/>
+</g>
+<g filter="url(#filter1_d_4_345)">
+<rect x="4" y="283" width="541" height="268" fill="url(#paint1_radial_4_345)"/>
+<rect x="15" y="294" width="519" height="246" stroke="url(#paint2_linear_4_345)" stroke-width="22"/>
+</g>
+<defs>
+<filter id="filter0_d_4_345" x="0" y="0" width="549" height="549" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4_345"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4_345" result="shape"/>
+</filter>
+<filter id="filter1_d_4_345" x="0" y="283" width="549" height="276" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4_345"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4_345" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_4_345" x1="274.5" y1="0" x2="274.5" y2="541" gradientUnits="userSpaceOnUse">
+<stop offset="0.331731" stop-color="#1E2021"/>
+<stop offset="1" stop-color="#454545"/>
+</linearGradient>
+<radialGradient id="paint1_radial_4_345" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(274 482.885) rotate(90) scale(172.392 761.39)">
+<stop stop-color="#454545"/>
+<stop offset="0.668269" stop-color="#1E2021"/>
+</radialGradient>
+<linearGradient id="paint2_linear_4_345" x1="274" y1="431.5" x2="274.5" y2="551" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1E2021"/>
+<stop offset="1" stop-color="#7B8387"/>
+</linearGradient>
+</defs>
+</svg>

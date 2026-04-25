@@ -1,0 +1,104 @@
+{
+  "fill" : {
+    "automatic-gradient" : "extended-srgb:0.00000,0.53333,1.00000,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "image-name" : "Group 10.svg",
+          "name" : "Group 10",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              0,
+              246
+            ]
+          }
+        },
+        {
+          "image-name" : "Group 8 2.png",
+          "name" : "Group 8 2",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              122.5,
+              127.49999999999994
+            ]
+          }
+        },
+        {
+          "image-name" : "Group 9 2.png",
+          "name" : "Group 9 2",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -121.5,
+              103.83716735370103
+            ]
+          }
+        },
+        {
+          "image-name" : "Group 11.svg",
+          "name" : "Group 11",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              0,
+              -34.167000000000144
+            ]
+          }
+        },
+        {
+          "image-name" : "Group 12.svg",
+          "name" : "Group 12",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              0,
+              -214.5
+            ]
+          }
+        },
+        {
+          "image-name" : "Group 13.svg",
+          "name" : "Group 13",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              0,
+              -29.5
+            ]
+          }
+        },
+        {
+          "image-name" : "Rectangle 1.svg",
+          "name" : "Rectangle 1",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              0,
+              -29.5
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : [
+      "macOS"
+    ]
+  }
+}
